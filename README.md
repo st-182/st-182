@@ -3,18 +3,52 @@
 
 <div align="center">
 
-<!-- Neon Cyan Arch Terminal Header -->
-<img src="https://demolab.com" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=1793D1&center=true&vCenter=true&width=600&lines=%24+whoami;Full-Stack+Web+Developer;%24+cat+%2Fetc%2Ftech-stack" alt="Typing SVG" />
 
-<br/>
+  <p>
+    <samp>
+      Building things for the web. <br/>
+      Focused on clean architecture, performance & open source.
+    </samp>
+  </p>
 
-| Layer | Stack |
-| :--- | :--- |
-| **🔥 Core Stack** | <a href="https://skillicons.dev"><img src="https://skillicons.dev" alt="Core Stack" /></a> |
-| **🎨 Frontend & Desktop** | <a href="https://skillicons.dev"><img src="https://skillicons.dev" alt="Frontend & Desktop" /></a> |
-| **⚙️ Backend & CMS** | <a href="https://skillicons.dev"><img src="https://skillicons.dev" alt="Backend & CMS" /></a> |
-| **🗄️ Data & Search** | <a href="https://skillicons.dev"><img src="https://skillicons.dev" alt="Data & Search" /></a> |
-| **🐧 OS & Workflow** | <a href="https://skillicons.dev"><img src="https://skillicons.dev" alt="OS & Workflow" /></a> |
+  <img src="https://img.shields.io/badge/OS-Arch%20Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Editor-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Focus-Full--Stack-222222?style=flat-square"/>
+
+</div>
+
+---
+
+### `01` / core technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,php,react,nextjs,remix,nodejs,laravel&theme=dark" />
+</p>
+
+### `02` / frontend
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,remix,tailwind,html,css,vite&theme=dark" />
+</p>
+
+### `03` / backend & cms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,wordpress,graphql&theme=dark" />
+</p>
+
+### `04` / databases & infrastructure
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,elasticsearch,docker,linux,git&theme=dark" />
+</p>
+
+---
+
+<div align="center">
+
+  <samp>「 Always learning. Always building. 」</samp>
 
 </div>
 
