@@ -3,18 +3,18 @@
 
 <div align="center">
 
-<!-- Animated Neon Arch Terminal Header -->
+<!-- Neon Cyan Arch Terminal Header -->
 <img src="https://demolab.com" alt="Typing SVG" />
 
 <br/>
 
-| Layer | Technologies |
+| Layer | Stack |
 | :--- | :--- |
-| **🔥 Core Stack** | <img src="https://shields.io" alt="TypeScript"/> <img src="https://shields.io" alt="React"/> <img src="https://shields.io" alt="Next.js"/> <img src="https://shields.io" alt="NestJS"/> <img src="https://shields.io" alt="PostgreSQL"/> <img src="https://shields.io" alt="Docker"/> |
-| **🎨 Frontend & Desktop** | <img src="https://shields.io" alt="JavaScript"/> <img src="https://shields.io" alt="Tailwind CSS"/> <img src="https://shields.io" alt="Electron"/> |
-| **⚙️ Backend & CMS** | <img src="https://shields.io" alt="PHP"/> <img src="https://shields.io" alt="GraphQL"/> <img src="https://shields.io" alt="WordPress"/> |
-| **🗄️ Data & Search** | <img src="https://shields.io" alt="Redis"/> <img src="https://shields.io" alt="MongoDB"/> <img src="https://shields.io" alt="MySQL"/> <img src="https://shields.io" alt="Elasticsearch"/> |
-| **🐧 OS & Workflow** | <img src="https://shields.io" alt="Arch Linux"/> <img src="https://shields.io" alt="Linux"/> <img src="https://shields.io" alt="Git"/> |
+| **🔥 Core Stack** | <a href="https://skillicons.dev"><img src="https://skillicons.dev" alt="Core Stack" /></a> |
+| **🎨 Frontend & Desktop** | <a href="https://skillicons.dev"><img src="https://skillicons.dev" alt="Frontend & Desktop" /></a> |
+| **⚙️ Backend & CMS** | <a href="https://skillicons.dev"><img src="https://skillicons.dev" alt="Backend & CMS" /></a> |
+| **🗄️ Data & Search** | <a href="https://skillicons.dev"><img src="https://skillicons.dev" alt="Data & Search" /></a> |
+| **🐧 OS & Workflow** | <a href="https://skillicons.dev"><img src="https://skillicons.dev" alt="OS & Workflow" /></a> |
 
 </div>
 
