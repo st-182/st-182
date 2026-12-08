@@ -7,8 +7,8 @@
 
   <p>
     <samp>
-      Building things for the web. <br/>
-      Focused on clean architecture, performance & open source.
+      Building end-to-end web solutions. <br/>
+      Focused on scalable architecture, performance, reliability, and clean code.
     </samp>
   </p>
 
