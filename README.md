@@ -1,5 +1,5 @@
-<h1 align="center">Welcome! Glad you visited my page to look for some of my projects! <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h1>
-<h3 style="display:flex; justify-content:center; align-items:center; background:rgba(0,0,0,0.2); border-radius:1rem;padding:1rem;" align="center" > \\\ Full-Stack Developer /// </h3>
+<h1 align="center">Full Stack Software Engineer: Building end-to-end web solutions with a focus on performance, reliability, and clean code.  <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h1>
+<h3 style="display:flex; justify-content:center; align-items:center; background:rgba(0,0,0,0.2); border-radius:1rem;padding:1rem;" align="center" > Feel free to explore the repositories or reach out to collaborate. </h3>
 
 <h3 align="left">⌨️ Languages and Tools ⌨️</h3>
 <p style="display:grid; grid-template-columns:repeat(10,1fr); gap:20px; background:rgba(255,255,255,0.07); border-radius:1rem; padding: 1rem;">
