@@ -1,15 +1,28 @@
 <h1 align="center">Full Stack Software Engineer: Building end-to-end web solutions with a focus on performance, reliability, and clean code.  <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h1>
 <h3 style="display:flex; justify-content:center; align-items:center; background:rgba(0,0,0,0.2); border-radius:1rem;padding:1rem;" align="center" > Feel free to explore the repositories or reach out to collaborate. </h3>
 
-### `$ neofetch --stack`
+<div align="center">
 
-| Layer | Core & Ecosystem |
+<!-- Neon Arch-inspired Terminal Header -->
+<img src="https://demolab.com" alt="Typing SVG" />
+
+<br/>
+
+### ⚡ Core Stack
+[![Core Skills](https://skillicons.dev)](https://skillicons.dev)
+
+<br/>
+
+### 🛠️ Full Ecosystem
+
+| Layer | Technologies |
 | :--- | :--- |
-| **Core** | ![TypeScript](https://shields.io) ![React](https://shields.io) ![Next.js](https://shields.io) ![NestJS](https://shields.io) ![PostgreSQL](https://shields.io) ![Docker](https://shields.io) |
 | **Frontend & Desktop** | ![JavaScript](https://shields.io) ![Tailwind CSS](https://shields.io) ![Electron](https://shields.io) |
 | **Backend & CMS** | ![PHP](https://shields.io) ![GraphQL](https://shields.io) ![WordPress](https://shields.io) |
 | **Data & Search** | ![Redis](https://shields.io) ![MongoDB](https://shields.io) ![MySQL](https://shields.io) ![Elasticsearch](https://shields.io) |
-| **OS & Workflow** | ![Arch Linux](https://shields.io) ![Linux](https://shields.io) ![Git](https://shields.io) |
+| **OS & DevOps** | ![Arch Linux](https://shields.io) ![Linux](https://shields.io) ![Git](https://shields.io) |
+
+</div>
 
 
 
