@@ -3,26 +3,21 @@
 
 <div align="center">
 
-<!-- Neon Arch-inspired Terminal Header -->
+<!-- Animated Neon Arch Terminal Header -->
 <img src="https://demolab.com" alt="Typing SVG" />
 
 <br/>
 
-### ⚡ Core Stack
-[![Core Skills](https://skillicons.dev)](https://skillicons.dev)
-
-<br/>
-
-### 🛠️ Full Ecosystem
-
-| Layer | Technologies |
+| Layer | Technologies (Neon Dark Theme) |
 | :--- | :--- |
-| **Frontend & Desktop** | ![JavaScript](https://shields.io) ![Tailwind CSS](https://shields.io) ![Electron](https://shields.io) |
-| **Backend & CMS** | ![PHP](https://shields.io) ![GraphQL](https://shields.io) ![WordPress](https://shields.io) |
-| **Data & Search** | ![Redis](https://shields.io) ![MongoDB](https://shields.io) ![MySQL](https://shields.io) ![Elasticsearch](https://shields.io) |
-| **OS & DevOps** | ![Arch Linux](https://shields.io) ![Linux](https://shields.io) ![Git](https://shields.io) |
+| **🔥 Core Stack** | ![TypeScript](https://shields.io) ![React](https://shields.io) ![Next.js](https://shields.io) ![NestJS](https://shields.io) ![PostgreSQL](https://shields.io) ![Docker](https://shields.io) |
+| **🎨 Frontend & Desktop** | ![JavaScript](https://shields.io) ![Tailwind CSS](https://shields.io) ![Electron](https://shields.io) |
+| **⚙️ Backend & CMS** | ![PHP](https://shields.io) ![GraphQL](https://shields.io) ![WordPress](https://shields.io) |
+| **🗄️ Data & Search** | ![Redis](https://shields.io) ![MongoDB](https://shields.io) ![MySQL](https://shields.io) ![Elasticsearch](https://shields.io) |
+| **🐧 OS & Workflow** | ![Arch Linux](https://shields.io) ![Linux](https://shields.io) ![Git](https://shields.io) |
 
 </div>
+
 
 
 
