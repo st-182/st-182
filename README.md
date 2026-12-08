@@ -1,7 +1,19 @@
 <h1 align="center">Full Stack Software Engineer: Building end-to-end web solutions with a focus on performance, reliability, and clean code.  <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h1>
 <h3 style="display:flex; justify-content:center; align-items:center; background:rgba(0,0,0,0.2); border-radius:1rem;padding:1rem;" align="center" > Feel free to explore the repositories or reach out to collaborate. </h3>
 
-<h3 align="left">⌨️ Languages and Tools ⌨️</h3>
+### `$ neofetch --stack`
+
+| Layer | Core & Ecosystem |
+| :--- | :--- |
+| **Core** | ![TypeScript](https://shields.io) ![React](https://shields.io) ![Next.js](https://shields.io) ![NestJS](https://shields.io) ![PostgreSQL](https://shields.io) ![Docker](https://shields.io) |
+| **Frontend & Desktop** | ![JavaScript](https://shields.io) ![Tailwind CSS](https://shields.io) ![Electron](https://shields.io) |
+| **Backend & CMS** | ![PHP](https://shields.io) ![GraphQL](https://shields.io) ![WordPress](https://shields.io) |
+| **Data & Search** | ![Redis](https://shields.io) ![MongoDB](https://shields.io) ![MySQL](https://shields.io) ![Elasticsearch](https://shields.io) |
+| **OS & Workflow** | ![Arch Linux](https://shields.io) ![Linux](https://shields.io) ![Git](https://shields.io) |
+
+
+
+<!-- <h3 align="left">⌨️ Languages and Tools ⌨️</h3>
 <p style="display:grid; grid-template-columns:repeat(10,1fr); gap:20px; background:rgba(255,255,255,0.07); border-radius:1rem; padding: 1rem;">
 <a href="https://www.php.net/" target="_blank" rel="noreferrer" style="; justify-self:center; display:flex; ">
   <img src="https://www.php.net/images/logos/php-logo-white.svg"  style="align-self:center; jus" alt="docker" width="40" height="40"/>
@@ -45,7 +57,7 @@
 <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
 </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-</a> </p>
+</a> </p> -->
 
 <!--
 ### 📈 My github stats 📈
