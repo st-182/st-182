@@ -8,15 +8,16 @@
 
 <br/>
 
-| Layer | Technologies (Neon Dark Theme) |
+| Layer | Technologies |
 | :--- | :--- |
-| **🔥 Core Stack** | ![TypeScript](https://shields.io) ![React](https://shields.io) ![Next.js](https://shields.io) ![NestJS](https://shields.io) ![PostgreSQL](https://shields.io) ![Docker](https://shields.io) |
-| **🎨 Frontend & Desktop** | ![JavaScript](https://shields.io) ![Tailwind CSS](https://shields.io) ![Electron](https://shields.io) |
-| **⚙️ Backend & CMS** | ![PHP](https://shields.io) ![GraphQL](https://shields.io) ![WordPress](https://shields.io) |
-| **🗄️ Data & Search** | ![Redis](https://shields.io) ![MongoDB](https://shields.io) ![MySQL](https://shields.io) ![Elasticsearch](https://shields.io) |
-| **🐧 OS & Workflow** | ![Arch Linux](https://shields.io) ![Linux](https://shields.io) ![Git](https://shields.io) |
+| **🔥 Core Stack** | <img src="https://shields.io" alt="TypeScript"/> <img src="https://shields.io" alt="React"/> <img src="https://shields.io" alt="Next.js"/> <img src="https://shields.io" alt="NestJS"/> <img src="https://shields.io" alt="PostgreSQL"/> <img src="https://shields.io" alt="Docker"/> |
+| **🎨 Frontend & Desktop** | <img src="https://shields.io" alt="JavaScript"/> <img src="https://shields.io" alt="Tailwind CSS"/> <img src="https://shields.io" alt="Electron"/> |
+| **⚙️ Backend & CMS** | <img src="https://shields.io" alt="PHP"/> <img src="https://shields.io" alt="GraphQL"/> <img src="https://shields.io" alt="WordPress"/> |
+| **🗄️ Data & Search** | <img src="https://shields.io" alt="Redis"/> <img src="https://shields.io" alt="MongoDB"/> <img src="https://shields.io" alt="MySQL"/> <img src="https://shields.io" alt="Elasticsearch"/> |
+| **🐧 OS & Workflow** | <img src="https://shields.io" alt="Arch Linux"/> <img src="https://shields.io" alt="Linux"/> <img src="https://shields.io" alt="Git"/> |
 
 </div>
+
 
 
 
